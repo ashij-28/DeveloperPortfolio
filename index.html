@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aashi Jain | Developer Portfolio</title>
+<style>
+  :root {
+    --bg: #f6f8fb; --surface: #ffffff; --text: #1d2733; --muted: #566475;
+    --navy: #1b3a5c; --accent: #2f6fa7; --line: #d9e1ea; --chip: #e6eef7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1722; --surface: #172233; --text: #e6edf5; --muted: #9fb0c3;
+      --navy: #9ec5ea; --accent: #6fb0ea; --line: #2a3a50; --chip: #1f3149;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Georgia, "Times New Roman", serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 1.25rem; }
+  header { background: #1b3a5c; color: #fff; padding: 3.5rem 0 2.5rem; }
+  header h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); letter-spacing: .01em; }
+  header p { margin: .35rem 0 0; font-family: system-ui, sans-serif; color: #cfe0f2; }
+  main section { padding: 2.2rem 0 0; }
+  h2 { font-size: 1.35rem; margin: 0 0 .7rem; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: .35rem; }
+  .skills { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; font-family: system-ui, sans-serif; }
+  .skills li { background: var(--chip); padding: .3rem .8rem; border-radius: 999px; font-size: .92rem; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.25rem; }
+  .card h3 { margin: 0 0 .3rem; font-size: 1.1rem; }
+  .card p { margin: 0 0 .7rem; color: var(--muted); }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .contact { font-family: system-ui, sans-serif; padding-left: 1.1rem; }
+  footer { margin-top: 3rem; padding: 1.5rem 0; border-top: 1px solid var(--line); color: var(--muted); font-family: system-ui, sans-serif; font-size: .88rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Aashi Jain</h1>
+    <p>B.Tech Computer Science &amp; Engineering (Data Science) &middot; K.R. Mangalam University &middot; Batch 2026&ndash;2030</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm a first-year Computer Science student specialising in Data Science. I enjoy building things that mix software and hardware: so far that includes an EMG-controlled bionic arm, a financial literacy web app called Pennywise, and the Linux, Bash, Python and API work collected in this portfolio. I'm especially interested in IoT, embedded systems, robotics and AI.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>Python</li><li>Bash</li><li>Linux</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+      <li>Git &amp; GitHub</li><li>REST APIs</li><li>VS Code</li><li>Arduino</li><li>ESP32</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>DeveloperPortfolio</h3>
+      <p>A beginner developer ecosystem portfolio: Linux system documentation, Bash automation scripts (system report and folder backup), GitHub and JSONPlaceholder API data fetched with Python and jq, a technical resume and a learning roadmap.</p>
+      <a href="https://github.com/ashij-28/DeveloperPortfolio">View DeveloperPortfolio on GitHub</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li>GitHub: <a href="https://github.com/ashij-28">github.com/ashij-28</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/aashi-jain-089549432">linkedin.com/in/aashi-jain-089549432</a></li>
+      <li>Email: <a href="mailto:ashi82j@gmail.com">ashi82j@gmail.com</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Aashi Jain</div>
+</footer>
+</body>
+</html>
