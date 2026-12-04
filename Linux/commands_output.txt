@@ -1,0 +1,32 @@
+$ grep PRETTY_NAME /etc/os-release | cut -d= -f2
+"Alpine Linux v3.21"
+
+$ uname -r
+6.18.60
+
+$ uname -m
+x86_64
+
+$ hostname
+localhost
+
+$ awk -F: '/model name/ {print $2; exit}' /proc/cpuinfo
+ AMD EPYC 7B13
+
+$ grep -c '^processor' /proc/cpuinfo
+6
+
+$ free -h
+              total        used        free      shared  buff/cache   available
+Mem:           3.8G      319.5M        3.3G        2.8M      218.5M        3.3G
+Swap:             0           0           0
+
+$ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+-               512M  2.8M  510M   1% /
+
+$ lsblk
+sh: lsblk: not found
+
+$ uptime
+ 14:21:19 up 1 day,  1:38,  0 users,  load average: 0.14, 0.20, 0.17
