@@ -1,0 +1,21 @@
+==============================================
+ Name: Aashi Jain | Roll No: 2601420011 | Date: Fri Dec  4 13:58:58 UTC 2026
+==============================================
+
+--- CPU ---
+Model : AMD EPYC 7B13
+Cores : 6
+
+--- Memory ---
+Total : 3.8G
+Used  : 324.5M
+
+--- Top 3 Processes by CPU ---
+USER     PID      %CPU   COMMAND
+1057     943799   6%     python3
+1057     929076   1%     python3
+root     12       0%     gunicorn
+
+==============================================
+ Report generated successfully.
+==============================================
